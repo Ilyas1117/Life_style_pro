@@ -1,0 +1,686 @@
+[2025-11-02T10:22:01.477+0000] {processor.py:186} INFO - Started process (PID=1922) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:01.478+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:22:01.480+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:01.480+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:01.508+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:01.503+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:22:01.511+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:01.548+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.076 seconds
+[2025-11-02T10:22:15.855+0000] {processor.py:186} INFO - Started process (PID=1933) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:15.856+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:22:15.858+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:15.858+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:15.877+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:15.874+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:22:15.878+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:15.897+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.048 seconds
+[2025-11-02T10:22:22.223+0000] {processor.py:186} INFO - Started process (PID=1951) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:22.224+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:22:22.226+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:22.226+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:22.258+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:22.253+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:22:22.260+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:22.284+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.067 seconds
+[2025-11-02T10:22:25.356+0000] {processor.py:186} INFO - Started process (PID=1987) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:25.357+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:22:25.361+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:25.360+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:25.389+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:25.384+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:22:25.391+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:25.421+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.072 seconds
+[2025-11-02T10:22:29.416+0000] {processor.py:186} INFO - Started process (PID=1988) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:29.417+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:22:29.421+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:29.420+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:29.460+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:29.451+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:22:29.462+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:29.486+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.078 seconds
+[2025-11-02T10:22:32.525+0000] {processor.py:186} INFO - Started process (PID=1995) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:32.527+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:22:32.530+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:32.529+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:32.563+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:32.557+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:22:32.564+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:32.585+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.067 seconds
+[2025-11-02T10:22:36.580+0000] {processor.py:186} INFO - Started process (PID=1996) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:36.581+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:22:36.584+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:36.584+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:36.608+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:36.605+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:22:36.609+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:36.632+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.059 seconds
+[2025-11-02T10:22:39.687+0000] {processor.py:186} INFO - Started process (PID=1997) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:39.689+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:22:39.692+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:39.692+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:39.725+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:22:39.720+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:22:39.727+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:22:39.749+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.068 seconds
+[2025-11-02T10:23:10.274+0000] {processor.py:186} INFO - Started process (PID=2060) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:23:10.275+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:23:10.278+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:23:10.278+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:23:10.298+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:23:10.294+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:23:10.301+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:23:10.328+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.062 seconds
+[2025-11-02T10:23:40.993+0000] {processor.py:186} INFO - Started process (PID=2123) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:23:40.997+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:23:41.002+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:23:41.001+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:23:41.038+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:23:41.031+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:23:41.040+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:23:41.067+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.095 seconds
+[2025-11-02T10:24:11.574+0000] {processor.py:186} INFO - Started process (PID=2186) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:24:11.575+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:24:11.577+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:24:11.577+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:24:11.594+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:24:11.592+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:24:11.595+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:24:11.614+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.046 seconds
+[2025-11-02T10:24:42.073+0000] {processor.py:186} INFO - Started process (PID=2249) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:24:42.074+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:24:42.077+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:24:42.077+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:24:42.098+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:24:42.094+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:24:42.099+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:24:42.121+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.056 seconds
+[2025-11-02T10:25:12.531+0000] {processor.py:186} INFO - Started process (PID=2312) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:25:12.534+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:25:12.539+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:25:12.538+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:25:12.566+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:25:12.562+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:25:12.567+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:25:12.586+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.072 seconds
+[2025-11-02T10:25:43.330+0000] {processor.py:186} INFO - Started process (PID=2375) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:25:43.331+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:25:43.334+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:25:43.334+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:25:43.351+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:25:43.348+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:25:43.352+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:25:43.369+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.046 seconds
+[2025-11-02T10:26:13.998+0000] {processor.py:186} INFO - Started process (PID=2438) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:26:13.999+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:26:14.001+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:26:14.001+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:26:14.016+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:26:14.014+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:26:14.017+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:26:14.038+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.045 seconds
+[2025-11-02T10:26:44.611+0000] {processor.py:186} INFO - Started process (PID=2501) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:26:44.616+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:26:44.621+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:26:44.620+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:26:44.677+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:26:44.671+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:26:44.679+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:26:44.718+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.121 seconds
+[2025-11-02T10:27:15.175+0000] {processor.py:186} INFO - Started process (PID=2564) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:27:15.176+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:27:15.181+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:27:15.180+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:27:15.205+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:27:15.198+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:27:15.207+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:27:15.232+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.064 seconds
+[2025-11-02T10:27:45.735+0000] {processor.py:186} INFO - Started process (PID=2627) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:27:45.737+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:27:45.740+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:27:45.740+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:27:45.758+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:27:45.754+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:27:45.760+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:27:45.781+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.057 seconds
+[2025-11-02T10:28:16.012+0000] {processor.py:186} INFO - Started process (PID=2690) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:28:16.014+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:28:16.020+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:28:16.019+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:28:16.060+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:28:16.052+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:28:16.063+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:28:16.101+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.103 seconds
+[2025-11-02T10:28:46.616+0000] {processor.py:186} INFO - Started process (PID=2753) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:28:46.620+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:28:46.624+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:28:46.623+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:28:46.655+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:28:46.647+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:28:46.657+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:28:46.691+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.085 seconds
+[2025-11-02T10:29:17.390+0000] {processor.py:186} INFO - Started process (PID=2816) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:29:17.391+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:29:17.393+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:29:17.393+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:29:17.408+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:29:17.406+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:29:17.409+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:29:17.429+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.045 seconds
+[2025-11-02T10:29:48.395+0000] {processor.py:186} INFO - Started process (PID=2879) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:29:48.397+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:29:48.399+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:29:48.399+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:29:48.415+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:29:48.413+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:29:48.417+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:29:48.435+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.045 seconds
+[2025-11-02T10:30:18.742+0000] {processor.py:186} INFO - Started process (PID=2942) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:30:18.743+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:30:18.749+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:30:18.748+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:30:18.768+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:30:18.764+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:30:18.770+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:30:18.794+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.068 seconds
+[2025-11-02T10:30:49.177+0000] {processor.py:186} INFO - Started process (PID=3005) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:30:49.179+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:30:49.183+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:30:49.182+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:30:49.202+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:30:49.199+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:30:49.203+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:30:49.222+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.052 seconds
+[2025-11-02T10:31:19.975+0000] {processor.py:186} INFO - Started process (PID=3069) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:31:19.977+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:31:19.979+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:31:19.979+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:31:19.997+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:31:19.995+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:31:19.998+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:31:20.016+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.047 seconds
+[2025-11-02T10:31:50.781+0000] {processor.py:186} INFO - Started process (PID=3132) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:31:50.782+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:31:50.784+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:31:50.784+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:31:50.802+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:31:50.799+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:31:50.803+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:31:50.823+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.048 seconds
+[2025-11-02T10:32:21.345+0000] {processor.py:186} INFO - Started process (PID=3195) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:32:21.347+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:32:21.350+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:32:21.350+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:32:21.370+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:32:21.366+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:32:21.372+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:32:21.391+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.053 seconds
+[2025-11-02T10:32:51.463+0000] {processor.py:186} INFO - Started process (PID=3258) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:32:51.465+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:32:51.468+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:32:51.468+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:32:51.484+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:32:51.482+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:32:51.486+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:32:51.507+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.050 seconds
+[2025-11-02T10:33:21.776+0000] {processor.py:186} INFO - Started process (PID=3321) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:33:21.777+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:33:21.781+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:33:21.780+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:33:21.799+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:33:21.795+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:33:21.800+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:33:21.825+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.057 seconds
+[2025-11-02T10:33:52.685+0000] {processor.py:186} INFO - Started process (PID=3384) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:33:52.686+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:33:52.689+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:33:52.689+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:33:52.702+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:33:52.699+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:33:52.703+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:33:52.726+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.048 seconds
+[2025-11-02T10:34:23.016+0000] {processor.py:186} INFO - Started process (PID=3447) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:34:23.017+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:34:23.020+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:34:23.020+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:34:23.037+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:34:23.034+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:34:23.038+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:34:23.058+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.047 seconds
+[2025-11-02T10:34:53.670+0000] {processor.py:186} INFO - Started process (PID=3510) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:34:53.671+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:34:53.675+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:34:53.675+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:34:53.692+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:34:53.689+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:34:53.693+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:34:53.714+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.052 seconds
+[2025-11-02T10:35:23.915+0000] {processor.py:186} INFO - Started process (PID=3573) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:35:23.916+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:35:23.920+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:35:23.919+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:35:23.937+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:35:23.935+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:35:23.938+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:35:23.960+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.051 seconds
+[2025-11-02T10:35:54.191+0000] {processor.py:186} INFO - Started process (PID=3636) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:35:54.192+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:35:54.197+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:35:54.196+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:35:54.216+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:35:54.213+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:35:54.217+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:35:54.236+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.057 seconds
+[2025-11-02T10:36:24.800+0000] {processor.py:186} INFO - Started process (PID=3699) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:36:24.802+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:36:24.805+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:36:24.805+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:36:24.826+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:36:24.821+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:36:24.827+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:36:24.854+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.061 seconds
+[2025-11-02T10:36:55.071+0000] {processor.py:186} INFO - Started process (PID=3762) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:36:55.072+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:36:55.075+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:36:55.075+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:36:55.092+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:36:55.089+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:36:55.093+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:36:55.111+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.045 seconds
+[2025-11-02T10:37:25.832+0000] {processor.py:186} INFO - Started process (PID=3825) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:37:25.834+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:37:25.837+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:37:25.836+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:37:25.854+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:37:25.852+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:37:25.856+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:37:25.876+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.049 seconds
+[2025-11-02T10:37:56.190+0000] {processor.py:186} INFO - Started process (PID=3888) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:37:56.191+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:37:56.194+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:37:56.194+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:37:56.215+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:37:56.211+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:37:56.216+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:37:56.237+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.054 seconds
+[2025-11-02T10:38:27.006+0000] {processor.py:186} INFO - Started process (PID=3951) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:38:27.008+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:38:27.012+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:38:27.011+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:38:27.034+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:38:27.029+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:38:27.036+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:38:27.062+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.064 seconds
+[2025-11-02T10:38:57.320+0000] {processor.py:186} INFO - Started process (PID=4014) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:38:57.321+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:38:57.326+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:38:57.325+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:38:57.340+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:38:57.336+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:38:57.341+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:38:57.367+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.057 seconds
+[2025-11-02T10:39:27.804+0000] {processor.py:186} INFO - Started process (PID=4077) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:39:27.805+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:39:27.808+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:39:27.808+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:39:27.823+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:39:27.820+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:39:27.824+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:39:27.843+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.045 seconds
+[2025-11-02T10:39:58.221+0000] {processor.py:186} INFO - Started process (PID=4140) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:39:58.223+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:39:58.226+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:39:58.225+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:39:58.254+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:39:58.251+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:39:58.255+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:39:58.276+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.061 seconds
+[2025-11-02T10:40:28.719+0000] {processor.py:186} INFO - Started process (PID=4203) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:40:28.720+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:40:28.723+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:40:28.723+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:40:28.738+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:40:28.736+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:40:28.739+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:40:28.760+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.046 seconds
+[2025-11-02T10:40:58.819+0000] {processor.py:186} INFO - Started process (PID=4266) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:40:58.820+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:40:58.824+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:40:58.823+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:40:58.840+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:40:58.836+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:40:58.842+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:40:58.864+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.054 seconds
+[2025-11-02T10:41:29.003+0000] {processor.py:186} INFO - Started process (PID=4329) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:41:29.004+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:41:29.007+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:41:29.007+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:41:29.024+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:41:29.021+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:41:29.026+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:41:29.047+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.049 seconds
+[2025-11-02T10:41:59.900+0000] {processor.py:186} INFO - Started process (PID=4392) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:41:59.901+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:41:59.905+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:41:59.905+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:41:59.920+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:41:59.917+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:41:59.921+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:41:59.943+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.050 seconds
+[2025-11-02T10:42:30.525+0000] {processor.py:186} INFO - Started process (PID=4455) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:42:30.527+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:42:30.530+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:42:30.530+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:42:30.549+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:42:30.545+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:42:30.551+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:42:30.575+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.058 seconds
+[2025-11-02T10:43:01.072+0000] {processor.py:186} INFO - Started process (PID=4518) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:43:01.073+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:43:01.076+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:43:01.076+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:43:01.097+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:43:01.093+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:43:01.099+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:43:01.119+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.054 seconds
+[2025-11-02T10:43:32.066+0000] {processor.py:186} INFO - Started process (PID=4581) to work on /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:43:32.067+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/etl_automation.py for tasks to queue
+[2025-11-02T10:43:32.070+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:43:32.069+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:43:32.086+0000] {logging_mixin.py:190} INFO - [2025-11-02T10:43:32.083+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/etl_automation.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/etl_automation.py", line 1, in <module>
+    from load import load_data_to_postgres
+ModuleNotFoundError: No module named 'load'
+[2025-11-02T10:43:32.087+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/etl_automation.py
+[2025-11-02T10:43:32.104+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/etl_automation.py took 0.044 seconds
